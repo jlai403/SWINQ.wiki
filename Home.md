@@ -1,1 +1,1 @@
-Welcome to the SwiftPredicates wiki!
+Welcome to the SWINQ Wiki!
