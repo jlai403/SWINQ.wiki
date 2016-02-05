@@ -1,7 +1,6 @@
 # TODO:
 
 * Array predicates
- * distinct
  * orderBy
  * count
  * min
