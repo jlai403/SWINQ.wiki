@@ -1,7 +1,6 @@
 # TODO:
 
 * Array predicates
- * skip
  * distinct
  * orderBy
  * count
